@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -11,16 +12,27 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
   <div class="ambient ambient-one" aria-hidden="true"></div>
   <div class="ambient ambient-two" aria-hidden="true"></div>
 
   <header class="site-header">
-    <a class="brand" href="#home" aria-label="Atharav home"><span class="brand-mark">AD</span><span>Atharav<span class="brand-dot">.</span></span></a>
+    <a class="brand" href="#home" aria-label="Atharav home">
+      <span class="brand-mark">AD</span>
+      <span>Atharav<span class="brand-dot">.</span></span>
+    </a>
+
     <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
     <nav id="nav" aria-label="Main navigation">
-      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
     </nav>
+
     <a class="header-cta" href="assets/Atharav_Deshpande_CV.pdf" download>Download CV <span>↗</span></a>
   </header>
 
@@ -30,74 +42,282 @@
         <div class="eyebrow"><span class="status-dot"></span> CLOUD · DEVOPS · SITE RELIABILITY</div>
         <h1>Building cloud systems.<br><span>Keeping them reliable.</span></h1>
         <p class="hero-intro">I'm Atharav Deshpande, an IT engineer focused on cloud operations, production support, automation, observability and reliable infrastructure.</p>
+
         <div class="hero-actions">
           <a class="btn btn-primary" href="#projects">Explore my projects <span>↘</span></a>
           <a class="btn btn-ghost" href="https://www.linkedin.com/in/atharavd/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
         </div>
-        <div class="hero-meta"><span>Dublin, Ireland</span><span class="meta-line"></span><span>Interested in Cloud · DevOps · SRE roles</span></div>
+
+        <div class="hero-meta">
+          <span>Dublin, Ireland</span>
+          <span class="meta-line"></span>
+          <span>Interested in Cloud · DevOps · SRE roles</span>
+        </div>
       </div>
+
       <div class="hero-visual reveal">
         <div class="photo-frame">
           <div class="photo-glow"></div>
           <img src="assets/profile.webp" alt="Atharav Deshpande" fetchpriority="high">
           <div class="photo-label"><span class="status-dot"></span> Cloud & Reliability Engineering</div>
         </div>
-        <div class="floating-card card-top"><span class="mini-icon">⌘</span><div><strong>Automation mindset</strong><small>Reduce toil · Improve reliability</small></div></div>
-        <div class="floating-card card-bottom"><span class="mini-icon green">↗</span><div><strong>Monitoring & response</strong><small>Metrics · Alerts · Incidents</small></div></div>
+
+        <div class="floating-card card-top">
+          <span class="mini-icon">⌘</span>
+          <div>
+            <strong>Automation mindset</strong>
+            <small>Reduce toil · Improve reliability</small>
+          </div>
+        </div>
+
+        <div class="floating-card card-bottom">
+          <span class="mini-icon green">↗</span>
+          <div>
+            <strong>Monitoring & response</strong>
+            <small>Metrics · Alerts · Incidents</small>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="ticker" aria-label="Technology focus"><div>AWS <b>✳</b> LINUX <b>✳</b> DOCKER <b>✳</b> PROMETHEUS <b>✳</b> GRAFANA <b>✳</b> PYTHON <b>✳</b> CI/CD <b>✳</b> SRE <b>✳</b></div></section>
+    <section class="ticker" aria-label="Technology focus">
+      <div>AWS <b>✳</b> LINUX <b>✳</b> DOCKER <b>✳</b> PROMETHEUS <b>✳</b> GRAFANA <b>✳</b> PYTHON <b>✳</b> CI/CD <b>✳</b> SRE <b>✳</b></div>
+    </section>
 
     <section class="section section-wrap" id="about">
-      <div class="section-heading reveal"><span class="section-kicker">01 / ABOUT</span><h2>Engineer by experience.<br><span>Cloud-native by direction.</span></h2></div>
+      <div class="section-heading reveal">
+        <span class="section-kicker">01 / ABOUT</span>
+        <h2>Engineer by experience.<br><span>Cloud-native by direction.</span></h2>
+      </div>
+
       <div class="about-grid reveal">
         <p class="about-lead">IT experience across network engineering, application support and production operations, backed by an MSc in Cloud Computing.</p>
+
         <div class="about-detail">
           <p>I enjoy troubleshooting real systems, improving visibility into service health, automating repeatable work and building practical cloud and DevOps projects. My focus is on dependable services, faster incident response and continuous improvement.</p>
-          <div class="stats"><div><strong>4+</strong><span>Years in IT<br>experience</span></div><div><strong>MSc</strong><span>Cloud Computing<br>National College of Ireland</span></div><div><strong>24×7</strong><span>Production support<br>experience</span></div></div>
+
+          <div class="stats">
+            <div><strong>4+</strong><span>Years in IT<br>experience</span></div>
+            <div><strong>MSc</strong><span>Cloud Computing<br>National College of Ireland</span></div>
+            <div><strong>24×7</strong><span>Production support<br>experience</span></div>
+          </div>
         </div>
       </div>
     </section>
 
     <section class="section section-wrap" id="skills">
-      <div class="section-heading reveal"><span class="section-kicker">02 / TOOLKIT</span><h2>Tools I use to <span>build & operate.</span></h2></div>
+      <div class="section-heading reveal">
+        <span class="section-kicker">02 / TOOLKIT</span>
+        <h2>Tools I use to <span>build & operate.</span></h2>
+      </div>
+
       <div class="skill-grid reveal">
-        <article class="skill-card"><div class="skill-symbol">☁</div><h3>Cloud & Infrastructure</h3><p>AWS · EC2 · S3 · RDS · VPC · IAM · CloudWatch · Linux</p></article>
-        <article class="skill-card"><div class="skill-symbol">⌘</div><h3>DevOps & Automation</h3><p>Docker · Docker Compose · Jenkins · Git · GitHub Actions · Bash · Python · CI/CD</p></article>
-        <article class="skill-card"><div class="skill-symbol">◉</div><h3>Observability & SRE</h3><p>Prometheus · Grafana · Datadog · PagerDuty · Node Exporter · Metrics · Alerting</p></article>
-        <article class="skill-card"><div class="skill-symbol">⌁</div><h3>Support & Reliability</h3><p>Production support · Incident response · Troubleshooting · RCA · SLA / SLO fundamentals</p></article>
+        <article class="skill-card">
+          <div class="skill-symbol">☁</div>
+          <h3>Cloud & Infrastructure</h3>
+          <p>AWS · EC2 · S3 · RDS · VPC · IAM · CloudWatch · Linux</p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-symbol">⌘</div>
+          <h3>DevOps & Automation</h3>
+          <p>Docker · Docker Compose · Jenkins · Git · GitHub Actions · Bash · Python · CI/CD</p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-symbol">◉</div>
+          <h3>Observability & SRE</h3>
+          <p>Prometheus · Grafana · Datadog · PagerDuty · Node Exporter · Metrics · Alerting</p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-symbol">⌁</div>
+          <h3>Support & Reliability</h3>
+          <p>Production support · Incident response · Troubleshooting · RCA · SLA / SLO fundamentals</p>
+        </article>
       </div>
     </section>
 
     <section class="section section-wrap" id="projects">
-      <div class="section-heading reveal"><span class="section-kicker">03 / SELECTED WORK</span><h2>Projects that turn <span>theory into practice.</span></h2><p class="heading-note">Selected personal, academic and repository projects. Each card describes the work at a high level; use the linked repository to review available code.</p></div>
+      <div class="section-heading reveal">
+        <span class="section-kicker">03 / SELECTED WORK</span>
+        <h2>Projects that turn <span>theory into practice.</span></h2>
+        <p class="heading-note">Selected personal, academic and repository projects. Each card describes the work at a high level; use the linked repository to review available code.</p>
+      </div>
+
       <div class="project-grid">
-        <article class="project-card featured reveal"><div class="project-top"><span class="project-type">SRE / OBSERVABILITY</span><span class="project-number">01</span></div><h3>CloudOps Banking API</h3><p>FastAPI banking API with monitoring for request rates, HTTP status codes, latency and infrastructure signals. Built Grafana dashboards and alert rules, then simulated traffic, failures and slow responses to explore service reliability.</p><div class="tags"><span>FastAPI</span><span>Docker</span><span>Prometheus</span><span>Grafana</span><span>Locust</span></div><div class="project-result">Observed load test: ~15.3 RPS · 0 failures in that run</div><a class="project-link" href="https://github.com/AtharavD10/cloudops-banking-api-sre" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
-        <article class="project-card reveal"><div class="project-top"><span class="project-type">DEVSECOPS / CI-CD</span><span class="project-number">02</span></div><h3>Secure CI/CD Demo</h3><p>Pipeline demonstration combining GitHub Actions, Docker, automated tests with pytest and container vulnerability scanning using Trivy.</p><div class="tags"><span>GitHub Actions</span><span>Docker</span><span>pytest</span><span>Trivy</span></div><a class="project-link" href="https://github.com/AtharavD10/secure-cicd-demo" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
-        <article class="project-card reveal"><div class="project-top"><span class="project-type">AWS / WEB APPLICATION</span><span class="project-number">03</span></div><h3>Last Mile Tracker</h3><p>Package tracking application project with a React frontend, Flask backend and AWS services planned/used for identity, data storage, hosting and notifications.</p><div class="tags"><span>React</span><span>Flask</span><span>Cognito</span><span>DynamoDB</span><span>Lambda</span><span>SNS</span></div><a class="project-link" href="https://github.com/AtharavD10/CPP" target="_blank" rel="noopener noreferrer">View project repository ↗</a></article>
-        <article class="project-card reveal"><div class="project-top"><span class="project-type">CI/CD / CODE QUALITY</span><span class="project-number">04</span></div><h3>Gym Management Web App</h3><p>Django and Python web application work incorporating Jenkins CI/CD and SonarQube static code analysis as part of the development workflow.</p><div class="tags"><span>Django</span><span>Python</span><span>Jenkins</span><span>SonarQube</span></div><span class="project-link text-link">Academic / personal project</span></article>
-        <article class="project-card reveal"><div class="project-top"><span class="project-type">DATA / CLOUD ANALYTICS</span><span class="project-number">05</span></div><h3>Cloud Trends Analysis</h3><p>Explored cloud-provider project data with Python and Jupyter, focusing on trend analysis and forecasting approaches including Prophet, ARIMA and LSTM.</p><div class="tags"><span>Python</span><span>Jupyter</span><span>Data Analysis</span><span>Forecasting</span></div><span class="project-link text-link">Academic / personal project</span></article>
-        <article class="project-card reveal"><div class="project-top"><span class="project-type">PRODUCTION OPERATIONS</span><span class="project-number">06</span></div><h3>Application Support & Cloud Operations</h3><p>Professional experience supporting Java-based fintech and banking applications, including production incident response, monitoring, on-call support, dashboards and automation of recurring operational tasks.</p><div class="tags"><span>AWS</span><span>Datadog</span><span>CloudWatch</span><span>PagerDuty</span><span>Python / Shell</span></div><span class="project-link text-link">Professional experience case study</span></article>
-        <article class="project-card reveal"><div class="project-top"><span class="project-type">KUBERNETES / DEPLOYMENT</span><span class="project-number">07</span></div><h3>Kubernetes & Helm Practice</h3><p>Hands-on deployment learning around Kubernetes resources, replicas, health probes, rolling updates, Helm releases and rollback workflows. Add a repository link or detailed demo when ready.</p><div class="tags"><span>Kubernetes</span><span>Kind</span><span>Helm</span><span>Deployment</span></div><span class="project-link text-link">Hands-on learning project</span></article>
-        <article class="project-card reveal"><div class="project-top"><span class="project-type">AUTOMATION / TOOLING</span><span class="project-number">08</span></div><h3>Installation & Operations Tools</h3><p>Scripts and tools repository for installation and operational automation. Useful examples can be highlighted here after confirming the contents and documenting usage.</p><div class="tags"><span>Scripts</span><span>Automation</span><span>Operations</span></div><a class="project-link" href="https://github.com/AtharavD10/installations-tools" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+        <article class="project-card featured reveal">
+          <div class="project-top"><span class="project-type">SRE / OBSERVABILITY</span><span class="project-number">01</span></div>
+          <h3>CloudOps Banking API</h3>
+          <p>FastAPI banking API with monitoring for request rates, HTTP status codes, latency and infrastructure signals. Built Grafana dashboards and alert rules, then simulated traffic, failures and slow responses to explore service reliability.</p>
+          <div class="tags"><span>FastAPI</span><span>Docker</span><span>Prometheus</span><span>Grafana</span><span>Locust</span></div>
+          <div class="project-result">Observed load test: ~15.3 RPS · 0 failures in that run</div>
+          <a class="project-link" href="https://github.com/AtharavD10/cloudops-banking-api-sre" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-top"><span class="project-type">DEVSECOPS / CI-CD</span><span class="project-number">02</span></div>
+          <h3>Secure CI/CD Demo</h3>
+          <p>Pipeline demonstration combining GitHub Actions, Docker, automated tests with pytest and container vulnerability scanning using Trivy.</p>
+          <div class="tags"><span>GitHub Actions</span><span>Docker</span><span>pytest</span><span>Trivy</span></div>
+          <a class="project-link" href="https://github.com/AtharavD10/secure-cicd-demo" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-top"><span class="project-type">AWS / WEB APPLICATION</span><span class="project-number">03</span></div>
+          <h3>Last Mile Tracker</h3>
+          <p>Package tracking application project with a React frontend, Flask backend and AWS services planned/used for identity, data storage, hosting and notifications.</p>
+          <div class="tags"><span>React</span><span>Flask</span><span>Cognito</span><span>DynamoDB</span><span>Lambda</span><span>SNS</span></div>
+          <a class="project-link" href="https://github.com/AtharavD10/CPP" target="_blank" rel="noopener noreferrer">View project repository ↗</a>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-top"><span class="project-type">CI/CD / CODE QUALITY</span><span class="project-number">04</span></div>
+          <h3>Gym Management Web App</h3>
+          <p>Django and Python web application work incorporating Jenkins CI/CD and SonarQube static code analysis as part of the development workflow.</p>
+          <div class="tags"><span>Django</span><span>Python</span><span>Jenkins</span><span>SonarQube</span></div>
+          <span class="project-link text-link">Academic / personal project</span>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-top"><span class="project-type">DATA / CLOUD ANALYTICS</span><span class="project-number">05</span></div>
+          <h3>Cloud Trends Analysis</h3>
+          <p>Explored cloud-provider project data with Python and Jupyter, focusing on trend analysis and forecasting approaches including Prophet, ARIMA and LSTM.</p>
+          <div class="tags"><span>Python</span><span>Jupyter</span><span>Data Analysis</span><span>Forecasting</span></div>
+          <span class="project-link text-link">Academic / personal project</span>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-top"><span class="project-type">PRODUCTION OPERATIONS</span><span class="project-number">06</span></div>
+          <h3>Application Support & Cloud Operations</h3>
+          <p>Professional experience supporting Java-based fintech and banking applications, including production incident response, monitoring, on-call support, dashboards and automation of recurring operational tasks.</p>
+          <div class="tags"><span>AWS</span><span>Datadog</span><span>CloudWatch</span><span>PagerDuty</span><span>Python / Shell</span></div>
+          <span class="project-link text-link">Professional experience case study</span>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-top"><span class="project-type">KUBERNETES / DEPLOYMENT</span><span class="project-number">07</span></div>
+          <h3>Kubernetes & Helm Practice</h3>
+          <p>Hands-on deployment learning around Kubernetes resources, replicas, health probes, rolling updates, Helm releases and rollback workflows. Add a repository link or detailed demo when ready.</p>
+          <div class="tags"><span>Kubernetes</span><span>Kind</span><span>Helm</span><span>Deployment</span></div>
+          <span class="project-link text-link">Hands-on learning project</span>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-top"><span class="project-type">AUTOMATION / TOOLING</span><span class="project-number">08</span></div>
+          <h3>Installation & Operations Tools</h3>
+          <p>Scripts and tools repository for installation and operational automation. Useful examples can be highlighted here after confirming the contents and documenting usage.</p>
+          <div class="tags"><span>Scripts</span><span>Automation</span><span>Operations</span></div>
+          <a class="project-link" href="https://github.com/AtharavD10/installations-tools" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+        </article>
       </div>
     </section>
 
     <section class="section section-wrap" id="experience">
-      <div class="section-heading reveal"><span class="section-kicker">04 / EXPERIENCE & EDUCATION</span><h2>Operations experience.<br><span>Cloud engineering ambition.</span></h2></div>
+      <div class="section-heading reveal">
+        <span class="section-kicker">04 / EXPERIENCE & EDUCATION</span>
+        <h2>Operations experience.<br><span>Cloud engineering ambition.</span></h2>
+      </div>
+
       <div class="timeline reveal">
-        <div class="timeline-item"><span class="timeline-date">JAN 2022 — JUL 2024</span><div><h3>Application Support Engineer</h3><p>DG Futuretech India Pvt. Ltd. · Pune, India</p><ul><li>Supported Java-based fintech and banking platforms for Japan-based clients.</li><li>Participated in 24×7 production support, monitoring and incident troubleshooting.</li><li>Worked with AWS, Datadog, CloudWatch, PagerDuty, SQL and scripting.</li><li>Created dashboards and automated recurring operational tasks.</li></ul></div></div>
-        <div class="timeline-item"><span class="timeline-date">JAN 2020 — DEC 2021</span><div><h3>Network Engineer</h3><p>Ganesh Fabrotech Pvt. Ltd. · Pune, India</p><p>Network engineering and IT infrastructure support experience.</p></div></div>
-        <div class="timeline-item"><span class="timeline-date">2024 — 2025</span><div><h3>MSc Cloud Computing · 2:1</h3><p>National College of Ireland · Dublin</p></div></div>
-        <div class="timeline-item"><span class="timeline-date">2023</span><div><h3>Bachelor of Computer Engineering</h3><p>Savitribai Phule Pune University · India</p></div></div>
+
+        <div class="timeline-item">
+          <span class="timeline-date">MAR 2022 — FEB 2024</span>
+
+          <div>
+            <h3>Support Engineer -- SRE &amp; Production Operations</h3>
+            <p>DG Futuretech India Pvt. Ltd. · Pune, India</p>
+
+            <ul>
+              <li>Delivered 24×7 L2 production support for mission-critical Java banking and fintech SaaS applications serving Japan-based clients, managing 15–20+ incidents weekly with approximately 95% SLA compliance.</li>
+
+              <li>Investigated production incidents using Java stack traces, application logs, Linux commands and SQL queries to diagnose batch failures, transaction errors and service disruptions.</li>
+
+              <li>Resolved a critical 5 AM IST batch failure across 8 dependent processes by identifying invalid Excel number formatting that triggered Java validation exceptions; coordinated corrective action and restored successful execution within 1.5 hours while meeting SLA.</li>
+
+              <li>Performed root-cause analysis and post-incident reviews, documented findings, updated operational runbooks and shared troubleshooting knowledge to improve team response and reduce recurrence.</li>
+
+              <li>Developed Python and Shell automation to detect and restart a frequently failing application connector, reducing manual intervention to nearly zero and saving approximately 20–30 minutes per incident.</li>
+
+              <li>Tested automation in development, obtained client approval for production deployment, documented the solution in Confluence and helped establish it as a standard operating procedure.</li>
+
+              <li>Monitored application and infrastructure health using Datadog, AWS CloudWatch and PagerDuty; maintained dashboards covering 100+ metrics and contributed to approximately 15% MTTR improvement.</li>
+
+              <li>Troubleshot AWS EC2, S3, RDS, VPC and IAM issues involving connectivity, access, availability and configuration; supported release validation and post-deployment checks.</li>
+
+              <li>Supported CI/CD and release operations using Jenkins, Git, GitHub, Bitbucket and Artifactory; assisted with Docker and Kubernetes troubleshooting and application availability.</li>
+
+              <li>Maintained 20+ operational runbooks and knowledge base articles while coordinating with developers, QA, infrastructure teams and Japan-based clients across time zones.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <span class="timeline-date">JAN 2020 — JUL 2021</span>
+
+          <div>
+            <h3>Network Engineer</h3>
+            <p>Ganesh Fabrotech Pvt. Ltd. · Pune, India</p>
+
+            <ul>
+              <li>Provided network engineering and IT infrastructure support, troubleshooting LAN connectivity, system availability, hardware, software and workstation performance.</li>
+
+              <li>Diagnosed TCP/IP, DNS, routing, IP configuration and LAN issues, restoring access to internal systems and network resources.</li>
+
+              <li>Installed, configured and maintained desktops, operating systems, business software and IT equipment to support operational continuity.</li>
+
+              <li>Investigated hardware, software and OS issues, performed corrective actions and escalated complex technical problems when required.</li>
+
+              <li>Supported user access, endpoint configuration, business application connectivity and routine IT maintenance.</li>
+
+              <li>Coordinated with internal teams and external vendors for issue resolution and equipment maintenance; documented troubleshooting procedures and system configurations.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <span class="timeline-date">2024 — 2025</span>
+          <div>
+            <h3>MSc Cloud Computing · 2:1</h3>
+            <p>National College of Ireland · Dublin</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <span class="timeline-date">2023</span>
+          <div>
+            <h3>Bachelor of Computer Engineering</h3>
+            <p>Savitribai Phule Pune University · India</p>
+          </div>
+        </div>
+
       </div>
     </section>
 
-    <section class="contact-section section-wrap" id="contact"><div class="contact-box reveal"><span class="section-kicker">05 / LET'S CONNECT</span><h2>Building reliable systems.<br><span>Ready for the next challenge.</span></h2><p>I'm interested in Cloud Engineering, DevOps, SRE and Production Support opportunities in Ireland.</p><div class="contact-actions"><a class="btn btn-primary" href="mailto:atharavd10@gmail.com">Email me ↗</a><a class="btn btn-ghost" href="https://www.linkedin.com/in/atharavd/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a class="btn btn-ghost" href="https://github.com/AtharavD10" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></section>
+    <section class="contact-section section-wrap" id="contact">
+      <div class="contact-box reveal">
+        <span class="section-kicker">05 / LET'S CONNECT</span>
+        <h2>Building reliable systems.<br><span>Ready for the next challenge.</span></h2>
+        <p>I'm interested in Cloud Engineering, DevOps, SRE and Production Support opportunities in Ireland.</p>
+
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:atharavd10@gmail.com">Email me ↗</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/atharavd/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a class="btn btn-ghost" href="https://github.com/AtharavD10" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">AD</span><span>Atharav<span class="brand-dot">.</span></span></a><span>© <span id="year"></span> Atharav Deshpande</span><a href="#home">Back to top ↑</a></footer>
+  <footer class="footer section-wrap">
+    <a class="brand" href="#home">
+      <span class="brand-mark">AD</span>
+      <span>Atharav<span class="brand-dot">.</span></span>
+    </a>
+    <span>© <span id="year"></span> Atharav Deshpande</span>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>
