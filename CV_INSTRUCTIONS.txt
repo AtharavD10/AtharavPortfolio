@@ -1,0 +1,2 @@
+Optional: copy your latest CV PDF into assets/ and name it Atharav_Deshpande_CV.pdf. The website Download CV button expects that exact filename. If you do not add a CV, remove or change that button in index.html.
+Before publishing, replace YOUR_EMAIL@example.com and the generic LinkedIn URL with your real contact details. Review project descriptions, repository links, dates and experience claims for accuracy.

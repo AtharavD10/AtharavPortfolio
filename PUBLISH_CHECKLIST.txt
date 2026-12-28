@@ -1,0 +1,7 @@
+Before publishing:
+1. Review project descriptions and repo links in index.html for accuracy.
+2. The email and LinkedIn links have been updated.
+3. Latest CV is included at assets/Atharav_Deshpande_CV.pdf.
+4. Profile image is assets/profile.webp (check it exists).
+5. Preview with VS Code Live Server.
+6. GitHub Pages: repository Settings > Pages > Deploy from a branch > main > / (root).
